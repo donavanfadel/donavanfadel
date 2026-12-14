@@ -1,9 +1,9 @@
 # Olá, eu sou o Donavan 👋
 
-**Gestor de TI em saúde · IA aplicada a sistemas hospitalares · Cibersegurança**
+**Gestor de TI e IA · Inteligência Artificial aplicada ao trabalho · Cibersegurança**
 
-🏥 Gerencio a TI de um hospital privado de médio porte no interior de SP: rede, servidores, Active Directory, ERP hospitalar, backup e segurança.
-🤖 No tempo que sobra, coloco IA pra trabalhar em cima disso tudo, sempre com acesso somente leitura aos dados e com a palavra final de uma pessoa.
+🤖 Meu foco é IA na prática: agentes, automações e IA conectada a sistemas e bancos de dados de verdade, sempre com acesso somente leitura e com a palavra final de uma pessoa.
+🖥️ Faço gestão de TI de ponta a ponta: rede, servidores, Active Directory, ERP, backup, segurança e governança. Serve pra qualquer setor; hoje aplico isso na área da saúde.
 💼 Também toco a **Fadel Sistemas Inteligentes**, minha empresa de consultoria em TI e IA.
 
 ---
@@ -49,12 +49,12 @@ No TikTok, como **Dônavan Fadel | Gestor de IA**, falo de IA como ferramenta de
 
 ## 🖥️ Infraestrutura que mantenho
 
-- 🗄️ **ERP hospitalar** em PostgreSQL e sistema de nefrologia em SQL Server, com upgrade de versão e tuning do banco
+- 🗄️ **ERP** em PostgreSQL e sistema de nefrologia em SQL Server, com upgrade de versão e tuning do banco
 - 💾 **Pipeline de backup** automatizado (ERP, SQL Server e AD) com envio pra storage externo
 - 🌐 **Segmentação de rede** saindo da rede plana pra VLANs, com pfSense e switches gerenciáveis
 - 🔐 **Hardening do Active Directory**: delegação de GPO e AppLocker
 - 🔄 **Migração para o servidor novo**, com AD, ERP e aplicações em VMs separadas
-- 🏗️ No hospital anterior, **implantei a versão web do ERP**, incluindo a migração do banco
+- 🏗️ Na empresa anterior, **implantei a versão web do ERP**, incluindo a migração do banco
 
 `pfSense` `Zabbix` `GLPI` `Active Directory` `PostgreSQL` `SQL Server` `Windows Server` `Kaspersky`
 
