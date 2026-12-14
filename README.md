@@ -11,7 +11,6 @@
 
 - 🔒 **Somente leitura por padrão.** IA conectada a banco de dados nunca escreve. Toda consulta passa por um guard *default-deny*.
 - 🙋 **A palavra final é de uma pessoa.** A IA investiga, diagnostica e sugere. Pagar, apagar, enviar ou aplicar mudança só acontece com um clique humano.
-- 📏 **Regras no repositório, não na memória.** Limites do agente ficam escritos no `CLAUDE.md` do projeto, porque um agente autônomo testa as bordas.
 - ✅ **Teste antes de confiar.** Conjunto *golden* de perguntas com resposta conhecida pra validar cada versão.
 - 💸 **Custo e latência também são requisito.** Prompt caching, consultas certificadas e reescrita de SQL pra usar índices.
 
@@ -36,11 +35,6 @@ Text-to-SQL sobre o PostgreSQL de um ERP: o gestor pergunta em português e rece
 IA com acesso somente leitura ao ERP que segue cada valor do atendimento ao faturamento, ao pagamento e à contabilidade, e aponta onde a receita se perdeu. Pensado como SaaS multi-cliente.
 `PostgreSQL` `Claude API` `SaaS`
 
-### 🛡️ Micro SOC (privado)
-SOC enxuto com ferramentas nativas do Windows: eventos de mais de 130 estações via Windows Event Forwarding, classificação MITRE ATT&CK, checagem de LGPD e a Claude API escrevendo a narrativa de cada incidente.
-🔜 Próxima versão: IA integrada ao Zabbix e ao pfSense, explicando a causa raiz e quem alterou o quê, e pedindo aprovação antes de qualquer ajuste.
-`PowerShell` `WEF` `IIS` `Claude API`
-
 ### 🔌 IA conectada à operação
 Claude ligado ao banco do ERP e aos servidores e microssistemas do ambiente. Depois de treinado no contexto, ele mapeia o ambiente e mostra em tempo real o que corrigir e otimizar. Um problema que levava até 6 dias pra resolver passou a levar 30 minutos.
 
@@ -49,7 +43,6 @@ Agentes com personalidades diferentes, construídos a partir de clones de pessoa
 `Claude Code` `multiagente` `skills`
 
 ### 🧩 Skills e ferramentas menores
-- 🎬 Skill de roteiro pra teleprompter que gera vídeos sobre IA no meu formato
 - 📱 Skill que limpa bloatware de fábrica do Android
 - 🧾 Emissor de NFS-e no padrão nacional pra várias empresas (em desenvolvimento)
 
